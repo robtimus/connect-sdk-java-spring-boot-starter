@@ -122,6 +122,7 @@ public class LoggingEndpoint {
         return Optional.of(loggers.size() == 1 ? loggers.iterator().next() : new CompoundCommunicatorLogger(loggers));
     }
 
+    @SuppressWarnings("squid:S9438") // fields can be written by JSON deserializers
     public static class LoggingCapableAndLoggerBeans {
 
         private List<String> connections = new ArrayList<>();

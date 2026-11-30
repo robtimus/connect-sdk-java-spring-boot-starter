@@ -182,6 +182,7 @@ public class ConnectionsEndpoint {
         }
     }
 
+    @SuppressWarnings("squid:S9438") // fields can be written by JSON deserializers
     public static class CloseableBeans {
 
         private List<String> connections = new ArrayList<>();
